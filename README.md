@@ -157,24 +157,24 @@ class ViewController: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
 
-        // Создание обычного нажатия
+        
         let tapGesture = UITapGestureRecognizer(target: self, action: #selector(handleTap))
         view.addGestureRecognizer(tapGesture)
 
-        // Создание долгого нажатия
+        
         let longPressGesture = UILongPressGestureRecognizer(target: self, action: #selector(handleLongPress))
 
         longPressGesture.minimumPressDuration = 0.5
         view.addGestureRecognizer(longPressGesture)
     }
 
-    // Обработка обычного нажатия
+    
     @objc func handleTap() {
         view.backgroundColor = .green
         print("Сработало обычное нажатие")
     }
 
-    // Обработка долгого нажатия
+   
     @objc func handleLongPress(gesture: UILongPressGestureRecognizer) {
 
         if gesture.state == .began {
